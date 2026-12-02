@@ -311,6 +311,21 @@
     <p class="lede reveal" data-ko="시뮬레이션이 아닙니다. FPGA 프로토타입 보드에서 MindCore가 실시간으로 추론하는 모습입니다." data-en="Not a simulation. This is MindCore inferring in real time on the FPGA prototype board.">Not a simulation. This is MindCore inferring in real time on the FPGA prototype board.</p>
 
     <div class="demo-grid">
+      <button class="dcard dcard--featured reveal" type="button" data-video="resources/MindCore-Firefly.mp4" data-title="Firefly on MindCore (AAAI 2027) · 3-PE Parallel 15-Lead ECG">
+        <span class="dcard__media"><img src="resources/poster-firefly.jpg" alt="Firefly 3-PE channel-parallel inference running on MindCore FPGA board with live 15-lead ECG telemetry" loading="lazy" decoding="async"><span class="dcard__play" aria-hidden="true"></span></span>
+        <span class="dcard__body">
+          <span class="dcard__tag" data-ko="대표 데모 · AAAI 2027 · 3-PE 병렬 심전도" data-en="Featured · AAAI 2027 · 3-PE Parallel ECG">Featured · AAAI 2027 · 3-PE Parallel ECG</span>
+          <span class="dcard__title" data-ko="Firefly on MindCore: 3-PE 병렬 Bit-Exact 실시간 추론" data-en="Firefly on MindCore: Bit-Exact 3-PE Parallel Inference">Firefly on MindCore: Bit-Exact 3-PE Parallel Inference</span>
+          <span class="dcard__text" data-ko="곱셈기 없는 스파이킹 SSM(73K 파라미터)이 100 MHz FPGA 프로토타입의 3개 코어에서 15리드 심전도(PTB)를 실시간 병렬 추론하는 장면입니다. UART 로그와 동적 전력(약 150 mW, 0.44 s/sample)을 실측으로 확인할 수 있습니다." data-en="Multiplier-free spiking SSM (73K params) running 15-lead PTB ECG classification in real time across 3 channel-parallel cores on our 100 MHz FPGA prototype, with live UART logs and dynamic power telemetry (0.44 s/sample, ~150 mW).">Multiplier-free spiking SSM (73K params) running 15-lead PTB ECG classification in real time across 3 channel-parallel cores on our 100 MHz FPGA prototype, with live UART logs and dynamic power telemetry (0.44 s/sample, ~150 mW).</span>
+          <span class="dcard__chips">
+            <span class="chip">0.44 s/sample</span>
+            <span class="chip">8.38× Speedup</span>
+            <span class="chip">Multiplier-Free</span>
+            <span class="chip">Bit-Exact</span>
+          </span>
+        </span>
+      </button>
+
       <button class="dcard reveal" type="button" data-video="resources/MindCore-MNIST.mp4" data-title="MNIST">
         <span class="dcard__media"><img src="resources/poster-mnist.jpg" alt="" loading="lazy" decoding="async"><span class="dcard__play" aria-hidden="true"></span></span>
         <span class="dcard__body">
