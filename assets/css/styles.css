@@ -558,28 +558,45 @@ ul,ol{margin:0;padding:0;list-style:none}
    RESEARCH
    ========================================================================== */
 .research{padding-block:var(--sec);background:linear-gradient(180deg,var(--bg-3),var(--bg))}
+.paper-list{display:grid;gap:18px;margin-top:clamp(36px,6vh,64px)}
 .paper{
   margin-top:clamp(36px,6vh,64px);padding:clamp(28px,3.4vw,44px);
   border-radius:var(--r-lg);border:1px solid var(--hair-2);
   background:linear-gradient(135deg,rgba(25,209,255,.07),rgba(76,36,255,.07));
   display:grid;grid-template-columns:1fr auto;gap:26px;align-items:start;
   position:relative;overflow:hidden;
+  transition:border-color .35s var(--ease),transform .45s var(--ease-out);
 }
+.paper-list .paper{margin-top:0;padding:clamp(22px,2.7vw,34px)}
+.paper-list .paper:not(.paper--featured){background:var(--card)}
+.paper-list .paper:not(.paper--featured)::before{opacity:.38}
+.paper:hover{border-color:rgba(255,255,255,.18);transform:translateY(-2px)}
 .paper::before{
   content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
   background:linear-gradient(135deg,rgba(25,209,255,.5),transparent 40%,rgba(76,36,255,.5));
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;
 }
+.paper__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
 .paper__year{
   display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.08);
   font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--ink-2);margin-bottom:16px;
 }
-.paper__title{font-size:clamp(1.2rem,2.3vw,1.7rem);letter-spacing:-.03em;line-height:1.24;max-width:26ch}
-.paper__authors{margin-top:14px;font-size:14.5px;color:var(--ink-2)}
-.paper__venue{margin-top:6px;font-size:14px;color:var(--ink-3)}
-.paper__tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.paper__side{display:flex;gap:8px;flex:none}
+.paper__meta .paper__year{margin-bottom:0}
+.paper__badge{
+  display:inline-block;padding:5px 12px;border-radius:999px;
+  background:rgba(25,209,255,.11);border:1px solid rgba(25,209,255,.26);
+  font-size:11.5px;font-weight:600;letter-spacing:.03em;color:#8CE9FF;
+}
+.paper__title{font-size:clamp(1.12rem,1.95vw,1.46rem);letter-spacing:-.025em;line-height:1.28;max-width:48ch}
+.paper__authors{margin-top:12px;font-size:14.2px;color:var(--ink-2);line-height:1.55}
+.paper__venue{margin-top:5px;font-size:13.8px;color:var(--ink-3);line-height:1.5}
+.paper__tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.paper__side{display:flex;flex-wrap:wrap;gap:8px;flex:none;align-items:center}
+.paper__note{
+  display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;
+  border:1px dashed var(--hair);font-size:12.5px;color:var(--ink-3);white-space:nowrap;
+}
 .paper__bib{
   grid-column:1/-1;margin:6px 0 0;padding:20px;border-radius:14px;
   background:rgba(0,0,0,.42);border:1px solid var(--hair-2);

@@ -249,7 +249,7 @@
         <li class="rm done">
           <span class="rm__dot" aria-hidden="true"></span>
           <span class="rm__k" data-ko="아키텍처 연구" data-en="Architecture research">Architecture research</span>
-          <span class="rm__v" data-ko="MCSoC 2025 논문 발표" data-en="Published at MCSoC 2025">Published at MCSoC 2025</span>
+          <span class="rm__v" data-ko="MCSoC·MICCAI·ICONIP·AAAI 논문 채택" data-en="Published at MCSoC, MICCAI, ICONIP &amp; AAAI">Published at MCSoC, MICCAI, ICONIP &amp; AAAI</span>
         </li>
         <li class="rm done">
           <span class="rm__dot" aria-hidden="true"></span>
@@ -380,29 +380,142 @@
     <h2 class="display reveal" data-ko="논문에서 실리콘까지" data-en="From paper to silicon">From paper to silicon</h2>
     <p class="lede reveal" data-ko="MindSyn의 기술은 검증된 학술 연구에 기반합니다." data-en="Our technology stands on peer-reviewed research.">Our technology stands on peer-reviewed research.</p>
 
-    <article class="paper reveal">
-      <div class="paper__main">
-        <span class="paper__year">2025</span>
-        <h3 class="paper__title">MindCore: Spike-Driven Programmable Accelerator for On-device Neuromorphic Computing</h3>
-        <p class="paper__authors">Hawon Park, Si Yong Lee, Ryangjin Lee, Yoora Kim, Yoon-Seok Yang</p>
-        <p class="paper__venue">IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC 2025)</p>
-        <div class="paper__tags">
-          <span class="chip">Spiking Neural Networks</span>
-          <span class="chip">Neuromorphic Computing</span>
-          <span class="chip">On-device AI</span>
+    <div class="paper-list">
+      <article class="paper paper--featured reveal">
+        <div class="paper__main">
+          <div class="paper__meta">
+            <span class="paper__year">2027</span>
+            <span class="paper__badge" data-ko="AAAI 2027 채택 · Main Technical Track" data-en="Accepted to AAAI 2027 · Main Technical Track">Accepted to AAAI 2027 · Main Technical Track</span>
+          </div>
+          <h3 class="paper__title">Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment</h3>
+          <p class="paper__authors">Si Yong Lee, Hawon Park, Ryangjin Lee, Yoon Seok Yang</p>
+          <p class="paper__venue">41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027)</p>
+          <div class="paper__tags">
+            <span class="chip">Spiking SSM</span>
+            <span class="chip">Multiplier-Free</span>
+            <span class="chip">Bit-Exact On-Device</span>
+          </div>
         </div>
-      </div>
-      <div class="paper__side">
-        <a class="btn btn--sm btn--ghost" href="resources/MindSyn_Paper.pdf" target="_blank" rel="noopener">PDF</a>
-        <button class="btn btn--sm btn--ghost" type="button" data-bib="bib1">BibTeX</button>
-      </div>
-      <pre class="paper__bib" id="bib1" hidden>@inproceedings{park2025mindcore,
+        <div class="paper__side">
+          <span class="paper__note" data-ko="논문·코드 공개 예정" data-en="Paper &amp; Code soon">Paper &amp; Code soon</span>
+          <button class="btn btn--sm btn--ghost" type="button" data-bib="bib-firefly">BibTeX</button>
+        </div>
+        <pre class="paper__bib" id="bib-firefly" hidden>@inproceedings{lee2027firefly,
+  title     = {Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment},
+  author    = {Lee, Si Yong and Park, Hawon and Lee, Ryangjin and Yang, Yoon Seok},
+  booktitle = {Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI)},
+  year      = {2027}
+}</pre>
+      </article>
+
+      <article class="paper reveal">
+        <div class="paper__main">
+          <div class="paper__meta">
+            <span class="paper__year">2026</span>
+            <span class="paper__badge">MICCAI 2026</span>
+          </div>
+          <h3 class="paper__title">SpikeMamba: Spike-Driven State Space Models for Energy-Efficient Biomedical Sequence Modeling</h3>
+          <p class="paper__authors">Si Yong Lee, Ryangjin Lee, Hawon Park, Yoora Kim, Byungkon Kang, Yoon Seok Yang</p>
+          <p class="paper__venue">29th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI 2026)</p>
+          <div class="paper__tags">
+            <span class="chip">Spiking SSM</span>
+            <span class="chip">Biomedical AI</span>
+            <span class="chip">Event-Driven</span>
+          </div>
+        </div>
+        <div class="paper__side">
+          <a class="btn btn--sm btn--ghost" href="https://hambuk.github.io/projects/spikemamba/" target="_blank" rel="noopener noreferrer">Project</a>
+          <a class="btn btn--sm btn--ghost" href="https://papers.miccai.org/miccai-2026/paper/4698_paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+          <a class="btn btn--sm btn--ghost" href="https://github.com/Brain-Inspired-Computing-Lab/SpikeMamba" target="_blank" rel="noopener noreferrer">Code</a>
+          <button class="btn btn--sm btn--ghost" type="button" data-bib="bib-spikemamba">BibTeX</button>
+        </div>
+        <pre class="paper__bib" id="bib-spikemamba" hidden>@inproceedings{lee2026spikemamba,
+  title     = {SpikeMamba: Spike-Driven State Space Models for Energy-Efficient Biomedical Sequence Modeling},
+  author    = {Lee, Si Yong and Lee, Ryangjin and Park, Hawon and Kim, Yoora and Kang, Byungkon and Yang, Yoon Seok},
+  booktitle = {Medical Image Computing and Computer Assisted Intervention (MICCAI)},
+  year      = {2026}
+}</pre>
+      </article>
+
+      <article class="paper reveal">
+        <div class="paper__main">
+          <div class="paper__meta">
+            <span class="paper__year">2026</span>
+            <span class="paper__badge">ICONIP 2026</span>
+          </div>
+          <h3 class="paper__title">TFST: A Hardware-Aware Spiking Transformer for On-Device Biomedical Time-Series Inference</h3>
+          <p class="paper__authors">Ryangjin Lee, Hawon Park, Si Yong Lee, Yoora Kim, Yoon Seok Yang</p>
+          <p class="paper__venue">33rd International Conference on Neural Information Processing (ICONIP 2026)</p>
+          <div class="paper__tags">
+            <span class="chip">Spiking Transformer</span>
+            <span class="chip">Hardware-Aware</span>
+            <span class="chip">On-device AI</span>
+          </div>
+        </div>
+        <div class="paper__side">
+          <button class="btn btn--sm btn--ghost" type="button" data-bib="bib-tfst">BibTeX</button>
+        </div>
+        <pre class="paper__bib" id="bib-tfst" hidden>@inproceedings{lee2026tfst,
+  title     = {TFST: A Hardware-Aware Spiking Transformer for On-Device Biomedical Time-Series Inference},
+  author    = {Lee, Ryangjin and Park, Hawon and Lee, Si Yong and Kim, Yoora and Yang, Yoon Seok},
+  booktitle = {International Conference on Neural Information Processing (ICONIP)},
+  year      = {2026}
+}</pre>
+      </article>
+
+      <article class="paper reveal">
+        <div class="paper__main">
+          <div class="paper__meta">
+            <span class="paper__year">2026</span>
+            <span class="paper__badge">IEEE Access</span>
+          </div>
+          <h3 class="paper__title">Advanced Training Algorithms in Sigma-Delta Spiking YOLO for Energy-Efficient Object Detection on Neuromorphic Hardware</h3>
+          <p class="paper__authors">D. Kim, G. Kim, M. Kim, Si Yong Lee, Yoon Seok Yang</p>
+          <p class="paper__venue">IEEE Access (2026)</p>
+          <div class="paper__tags">
+            <span class="chip">Neuromorphic Vision</span>
+            <span class="chip">Sigma-Delta SNN</span>
+            <span class="chip">Object Detection</span>
+          </div>
+        </div>
+        <div class="paper__side">
+          <button class="btn btn--sm btn--ghost" type="button" data-bib="bib-sdyolo">BibTeX</button>
+        </div>
+        <pre class="paper__bib" id="bib-sdyolo" hidden>@article{kim2026sigmadeltayolo,
+  title   = {Advanced Training Algorithms in Sigma-Delta Spiking YOLO for Energy-Efficient Object Detection on Neuromorphic Hardware},
+  author  = {Kim, D. and Kim, G. and Kim, M. and Lee, Si Yong and Yang, Yoon Seok},
+  journal = {IEEE Access},
+  year    = {2026}
+}</pre>
+      </article>
+
+      <article class="paper paper--featured reveal">
+        <div class="paper__main">
+          <div class="paper__meta">
+            <span class="paper__year">2025</span>
+            <span class="paper__badge">IEEE MCSoC 2025</span>
+          </div>
+          <h3 class="paper__title">MindCore: Spike-Driven Programmable Accelerator for On-device Neuromorphic Computing</h3>
+          <p class="paper__authors">Hawon Park, Si Yong Lee, Ryangjin Lee, Yoora Kim, Yoon-Seok Yang</p>
+          <p class="paper__venue">IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC 2025)</p>
+          <div class="paper__tags">
+            <span class="chip">Spiking Neural Networks</span>
+            <span class="chip">Neuromorphic Computing</span>
+            <span class="chip">On-device AI</span>
+          </div>
+        </div>
+        <div class="paper__side">
+          <a class="btn btn--sm btn--ghost" href="resources/MindSyn_Paper.pdf" target="_blank" rel="noopener">PDF</a>
+          <button class="btn btn--sm btn--ghost" type="button" data-bib="bib1">BibTeX</button>
+        </div>
+        <pre class="paper__bib" id="bib1" hidden>@inproceedings{park2025mindcore,
   title     = {MindCore: Spike-Driven Programmable Accelerator for On-device Neuromorphic Computing},
   author    = {Park, Hawon and Lee, Si Yong and Lee, Ryangjin and Kim, Yoora and Yang, Yoon-Seok},
   booktitle = {IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)},
   year      = {2025}
 }</pre>
-    </article>
+      </article>
+    </div>
 
     <div class="hl-grid">
       <div class="hl reveal"><h4 data-ko="초저전력 AI" data-en="Ultra-low-power AI">Ultra-low-power AI</h4><p data-ko="이벤트 구동 처리로 얻는 전력 효율" data-en="Power efficiency from event-driven processing">Power efficiency from event-driven processing</p></div>
